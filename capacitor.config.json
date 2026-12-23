@@ -1,0 +1,15 @@
+{
+  "appId": "com.pescost.calculator",
+  "appName": "PES Calculator",
+  "webDir": "www",
+  "backgroundColor": "#17191c",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "backgroundColor": "#17191c",
+      "style": "DARK"
+    }
+  }
+}
